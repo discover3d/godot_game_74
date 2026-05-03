@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://mat/MistyHillsWShader.tres" type="Shader" id=1]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/mist_color = Color( 0.74902, 0.721569, 0.666667, 1 )
+shader_param/mist_strength = 0.002

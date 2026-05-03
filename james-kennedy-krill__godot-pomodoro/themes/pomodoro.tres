@@ -1,0 +1,5 @@
+[gd_resource type="Theme" format=3 uid="uid://c2amxpsv2p18k"]
+
+[resource]
+SpinBox/constants/field_and_buttons_separation = 5
+SpinBox/constants/set_min_buttons_width_from_icons = 140

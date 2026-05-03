@@ -1,0 +1,148 @@
+[gd_scene load_steps=3 format=3 uid="uid://dglrhmhgkq67d"]
+
+[ext_resource type="Script" uid="uid://biue66oqvfp07" path="res://scripts/TimerUI.gd" id="1"]
+[ext_resource type="Script" uid="uid://crrjwbtgxvlih" path="res://scripts/ProgressRing.gd" id="2"]
+
+[node name="TimerUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Margin/VBox/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "Pomodoro"
+
+[node name="Cycle" type="Label" parent="Margin/VBox/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cycle 0/4"
+horizontal_alignment = 2
+
+[node name="ClockWrap" type="CenterContainer" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Progress" type="Control" parent="Margin/VBox/ClockWrap"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 420)
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="TimeLabel" type="Label" parent="Margin/VBox/ClockWrap/Progress"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 420)
+layout_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 96
+text = "25:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="StartStop" type="Button" parent="Margin/VBox/Controls"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start"
+
+[node name="PauseResume" type="Button" parent="Margin/VBox/Controls"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pause"
+
+[node name="Skip" type="Button" parent="Margin/VBox/Controls"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Skip"
+
+[node name="Settings" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Work" type="SpinBox" parent="Margin/VBox/Settings"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 180.0
+value = 25.0
+prefix = "Work:"
+suffix = "min"
+
+[node name="Short" type="SpinBox" parent="Margin/VBox/Settings"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 60.0
+value = 5.0
+prefix = "Short Break:"
+suffix = "min"
+
+[node name="Long" type="SpinBox" parent="Margin/VBox/Settings"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 180.0
+value = 15.0
+prefix = "Long Break:"
+suffix = "min"
+
+[node name="Cycles" type="SpinBox" parent="Margin/VBox/Settings"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 12.0
+value = 4.0
+prefix = "Cycles:"
+suffix = " "
+
+[node name="MarginContainer" type="MarginContainer" parent="Margin/VBox"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="Toast" type="Label" parent="Margin"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+horizontal_alignment = 1

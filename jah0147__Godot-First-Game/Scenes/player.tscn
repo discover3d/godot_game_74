@@ -1,0 +1,55 @@
+[gd_scene load_steps=8 format=3 uid="uid://bgfgajjlygfwc"]
+
+[ext_resource type="Texture2D" uid="uid://ix7lwtjifg8l" path="res://Godot-First-Game/Assets/sprites/knight.png" id="1_t6obf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2nib"]
+atlas = ExtResource("1_t6obf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xfchs"]
+atlas = ExtResource("1_t6obf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_do4xq"]
+atlas = ExtResource("1_t6obf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nn1ka"]
+atlas = ExtResource("1_t6obf")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n8mb4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l2nib")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xfchs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_do4xq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nn1ka")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aky46"]
+size = Vector2(9, 14)
+
+[node name="Player" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -13)
+sprite_frames = SubResource("SpriteFrames_n8mb4")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.965631
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, -8)
+shape = SubResource("RectangleShape2D_aky46")

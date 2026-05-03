@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://cohsvvt2ho72p"]
+
+[ext_resource type="PackedScene" uid="uid://cmeklv2i7sdmr" path="res://scenes/world/Backdrop3D.tscn" id="1_rvslj"]
+[ext_resource type="PackedScene" uid="uid://dglrhmhgkq67d" path="res://scenes/ui/TimerUI.tscn" id="2_0bbpv"]
+[ext_resource type="Theme" uid="uid://c2amxpsv2p18k" path="res://themes/pomodoro.tres" id="3_0bbpv"]
+
+[node name="Main" type="Node3D"]
+
+[node name="Backdrop3D" parent="." instance=ExtResource("1_rvslj")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TimerUi" parent="CanvasLayer" instance=ExtResource("2_0bbpv")]
+theme = ExtResource("3_0bbpv")

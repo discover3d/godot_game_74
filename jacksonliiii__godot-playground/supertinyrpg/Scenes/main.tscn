@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8f0i3fp6bsne"]
+
+[ext_resource type="PackedScene" uid="uid://ui07eg6qwp8p" path="res://Scenes/tile_maps.tscn" id="1_0otpy"]
+[ext_resource type="PackedScene" uid="uid://b1ngdnd3mtjab" path="res://Scenes/soldier.tscn" id="1_w5avh"]
+[ext_resource type="PackedScene" uid="uid://n7b0nn28oeux" path="res://Scenes/wizard.tscn" id="3_x8nb2"]
+
+[node name="Main" type="Node2D"]
+
+[node name="TileMaps" parent="." instance=ExtResource("1_0otpy")]
+
+[node name="Soldier" parent="." instance=ExtResource("1_w5avh")]
+
+[node name="Wizard" parent="Soldier" instance=ExtResource("3_x8nb2")]
+position = Vector2(-24, -14)
+collision_layer = 2

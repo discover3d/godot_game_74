@@ -1,0 +1,346 @@
+[gd_scene load_steps=27 format=4 uid="uid://ui07eg6qwp8p"]
+
+[ext_resource type="Texture2D" uid="uid://obv52v6jpj8e" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/grass.png" id="1_gub63"]
+[ext_resource type="Texture2D" uid="uid://bmm4bbw3ylckx" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/plains.png" id="2_601yf"]
+[ext_resource type="Texture2D" uid="uid://d2rj47uula23p" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water1.png" id="3_vfpqj"]
+[ext_resource type="Texture2D" uid="uid://dgkf768lanadj" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water2.png" id="4_tn27s"]
+[ext_resource type="Texture2D" uid="uid://de1f7qxrsbtdr" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water3.png" id="5_ku4cr"]
+[ext_resource type="Texture2D" uid="uid://01ea2omq833c" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water4.png" id="6_pg4dw"]
+[ext_resource type="Texture2D" uid="uid://85dv4iv0pa2g" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water5.png" id="7_mghqe"]
+[ext_resource type="Texture2D" uid="uid://cvkpiltq5vxsq" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/water6.png" id="8_kbiln"]
+[ext_resource type="Texture2D" uid="uid://0f12r13oc8q4" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/decor_8x8.png" id="9_18767"]
+[ext_resource type="Texture2D" uid="uid://bokghcfwe5gnh" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/decor_16x16.png" id="10_srwxq"]
+[ext_resource type="Texture2D" uid="uid://bgl0tkxxd4k1f" path="res://Assets/Background/mystic_woods_2.2/sprites/tilesets/fences.png" id="11_aaame"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vj815"]
+texture = ExtResource("1_gub63")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jg4xi"]
+texture = ExtResource("2_601yf")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xhml8"]
+texture = ExtResource("3_vfpqj")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kemhy"]
+texture = ExtResource("4_tn27s")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_272fn"]
+texture = ExtResource("5_ku4cr")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ds1my"]
+texture = ExtResource("6_pg4dw")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wxm68"]
+texture = ExtResource("7_mghqe")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q4r18"]
+texture = ExtResource("8_kbiln")
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q2u6i"]
+texture = ExtResource("11_aaame")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_025rr"]
+sources/0 = SubResource("TileSetAtlasSource_vj815")
+sources/1 = SubResource("TileSetAtlasSource_jg4xi")
+sources/2 = SubResource("TileSetAtlasSource_xhml8")
+sources/3 = SubResource("TileSetAtlasSource_kemhy")
+sources/4 = SubResource("TileSetAtlasSource_272fn")
+sources/5 = SubResource("TileSetAtlasSource_ds1my")
+sources/6 = SubResource("TileSetAtlasSource_wxm68")
+sources/7 = SubResource("TileSetAtlasSource_q4r18")
+sources/8 = SubResource("TileSetAtlasSource_q2u6i")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_crjc5"]
+texture = ExtResource("9_18767")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2ils1"]
+texture = ExtResource("10_srwxq")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xttyn"]
+texture = ExtResource("11_aaame")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mib3l"]
+texture = ExtResource("2_601yf")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0ate1"]
+sources/0 = SubResource("TileSetAtlasSource_crjc5")
+sources/1 = SubResource("TileSetAtlasSource_2ils1")
+sources/2 = SubResource("TileSetAtlasSource_xttyn")
+sources/3 = SubResource("TileSetAtlasSource_mib3l")
+
+[node name="TileMaps" type="Node2D"]
+
+[node name="TileMapLayer0" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD8//z/AAAAAAAAAAD8//3/AAAAAAAAAAD8//7/AAAAAAAAAAD8////AQAAAAMAAAD8/wAAAAAAAAAAAAD8/wEAAQADAAAAAAD8/wIAAQAEAAEAAAD8/wMAAQACAAEAAAD9//z/AAAAAAAAAAD9//3/AAAAAAAAAAD9//7/AAAAAAAAAAD9////AAAAAAAAAAD9/wAAAAAAAAAAAAD9/wEAAAAAAAAAAAD9/wIAAQACAAAAAAD9/wMAAQACAAEAAAD+//z/AAAAAAAAAAD+//3/AAAAAAAAAAD+//7/AAAAAAAAAAD+////AAAAAAAAAAD+/wAAAAAAAAAAAAD+/wEAAAAAAAAAAAD+/wIAAQADAAAAAAD+/wMAAQADAAEAAAD///z/AAAAAAAAAAD///3/AAAAAAAAAAD///7/AAAAAAAAAAD/////AAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAD//wIAAAAAAAAAAAD//wMAAAAAAAAAAAAAAPz/AAAAAAAAAAAAAP3/AAAAAAAAAAAAAP7/AAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAABAPz/AAAAAAAAAAABAP3/AAAAAAAAAAABAP7/AAAAAAAAAAABAP//AAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAABAAMAAAAAAAAAAAACAPz/AAAAAAAAAAACAP3/AAAAAAAAAAACAP7/AAAAAAAAAAACAP//AAAAAAAAAAACAAAAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAAAAAAAAAACAAMAAAAAAAAAAAADAPz/AAAAAAAAAAADAP3/AAAAAAAAAAADAP7/AAAAAAAAAAADAP//AAAAAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAAAAAAAAAAD5//r/AAAAAAAAAAD5//v/AAAAAAAAAAD5//z/AAAAAAAAAAD5//3/AAAAAAAAAAD5//7/AAAAAAAAAAD5////AAAAAAAAAAD5/wAAAAAAAAAAAAD5/wEAAAAAAAAAAAD5/wIAAAAAAAAAAAD5/wMAAAAAAAAAAAD5/wQAAAAAAAAAAAD5/wUAAAAAAAAAAAD6//r/AAAAAAAAAAD6//v/AQAAAAAAAAD6//z/AQAAAAEAAAD6//3/AQAAAAIAAAD6//7/AAAAAAAAAAD6////AAAAAAAAAAD6/wAAAAAAAAAAAAD6/wEAAQABAAAAAAD6/wIAAQABAAEAAAD6/wMAAQABAAIAAAD6/wQAAAAAAAAAAAD6/wUAAAAAAAAAAAD7//r/AAAAAAAAAAD7//v/AAAAAAAAAAD7//z/AAAAAAAAAAD7//3/AAAAAAAAAAD7//7/AAAAAAAAAAD7////AAAAAAAAAAD7/wAAAAAAAAAAAAD7/wEAAQACAAAAAAD7/wIAAQACAAEAAAD7/wMAAQAFAAAAAAD7/wQAAQABAAIAAAD7/wUAAAAAAAAAAAD8//r/AAAAAAAAAAD8//v/AAAAAAAAAAD8/wQAAQACAAIAAAD8/wUAAAAAAAAAAAD9//r/AAAAAAAAAAD9//v/AAAAAAAAAAD9/wQAAQACAAIAAAD9/wUAAAAAAAAAAAD+//r/AAAAAAAAAAD+//v/AAAAAAAAAAD+/wQAAQADAAIAAAD+/wUAAAAAAAAAAAD///r/AAAAAAAAAAD///v/AAAAAAAAAAD//wQAAAAAAAAAAAD//wUAAAAAAAAAAAAAAPr/AAAAAAAAAAAAAPv/AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAABAPr/AAAAAAAAAAABAPv/AAAAAAAAAAABAAQAAAAAAAAAAAABAAUAAAAAAAAAAAACAPr/AAAAAAAAAAACAPv/AAAAAAAAAAACAAQAAAAAAAAAAAACAAUAAAAAAAAAAAADAPr/AAAAAAAAAAADAPv/AAAAAAAAAAADAAQAAAAAAAAAAAADAAUAAAAAAAAAAAAEAPr/AAAAAAAAAAAEAPv/AAAAAAAAAAAEAPz/AAAAAAAAAAAEAP3/AAAAAAAAAAAEAP7/AAAAAAAAAAAEAP//AAAAAAAAAAAEAAAAAAAAAAAAAAAEAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAAAAAAAAAAAEAAQAAAAAAAAAAAAEAAUAAAAAAAAAAAAFAPr/AAAAAAAAAAAFAPv/AAAAAAAAAAAFAPz/AAAAAAAAAAAFAP3/AAAAAAAAAAAFAP7/AAAAAAAAAAAFAP//AAAAAAAAAAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAFAAQAAAAAAAAAAAAFAAUAAAAAAAAAAAAGAPr/AAAAAAAAAAAGAPv/AAAAAAAAAAAGAPz/AAAAAAAAAAAGAP3/AAAAAAAAAAAGAP7/AAAAAAAAAAAGAP//AAAAAAAAAAAGAAAAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAAAAAAAAAAAGAAQAAAAAAAAAAAAGAAUAAAAAAAAAAAD7//n/AAAAAAAAAAD8//n/AAAAAAAAAAD9//n/AAAAAAAAAAD+//n/AAAAAAAAAAD///n/AAAAAAAAAAAAAPn/AAAAAAAAAAABAPn/AAAAAAAAAAACAPn/AAAAAAAAAAADAPn/AAAAAAAAAAAEAPn/AAAAAAAAAAD4//z/AAAAAAAAAAD4//3/AAAAAAAAAAD4//7/AAAAAAAAAAD4////AAAAAAAAAAD4/wAAAAAAAAAAAAD4/wEAAAAAAAAAAAD4/wIAAAAAAAAAAAD4/wMAAAAAAAAAAAAHAPz/AAAAAAAAAAAHAP3/AAAAAAAAAAAHAP7/AAAAAAAAAAAHAP//AAAAAAAAAAAHAAAAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAAAAAAAAAAD7/wYAAAAAAAAAAAD8/wYAAAAAAAAAAAD9/wYAAAAAAAAAAAD+/wYAAAAAAAAAAAD//wYAAAAAAAAAAAAAAAYAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAAAAAAAAAADAAYAAAAAAAAAAAAEAAYAAAAAAAAAAAD4/wQAAAAAAAAAAAD4/wUAAAAAAAAAAAD4/wYAAAAAAAAAAAD5/wYAAAAAAAAAAAD6/wYAAAAAAAAAAAAFAAYAAAAAAAAAAAAGAAYAAAAAAAAAAAAHAAYAAAAAAAAAAAAHAAUAAAAAAAAAAAAHAAQAAAAAAAAAAAAFAPn/AAAAAAAAAAAGAPn/AAAAAAAAAAAHAPn/AAAAAAAAAAAHAPr/AAAAAAAAAAAHAPv/AAAAAAAAAAD6//n/AAAAAAAAAAD5//n/AAAAAAAAAAD4//n/AAAAAAAAAAD4//r/AAAAAAAAAAD4//v/AAAAAAAAAAA=")
+tile_set = SubResource("TileSet_025rr")
+
+[node name="TileMapLayer1" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD4//n/AgABAAMAAAAHAPn/AgADAAMAAAD5//n/AgACAAMAAAD6//n/AgACAAMAAAD7//n/AgACAAMAAAD8//n/AgACAAMAAAD9//n/AgACAAMAAAD+//n/AgACAAMAAAD///n/AgACAAMAAAAAAPn/AgACAAMAAAABAPn/AgACAAMAAAACAPn/AgACAAMAAAADAPn/AgACAAMAAAAEAPn/AgACAAMAAAAFAPn/AgACAAMAAAAGAPn/AgACAAMAAAD4/wYAAgABAAIAAAAHAAYAAgADAAIAAAD5/wYAAgACAAIAAAD6/wYAAgACAAIAAAD7/wYAAgACAAIAAAD8/wYAAgACAAIAAAD9/wYAAgACAAIAAAD+/wYAAgACAAIAAAD//wYAAgACAAIAAAAAAAYAAgACAAIAAAABAAYAAgACAAIAAAACAAYAAgACAAIAAAADAAYAAgACAAIAAAAEAAYAAgACAAIAAAAFAAYAAgACAAIAAAAGAAYAAgACAAIAAAD4//r/AgAAAAEAAAD4//v/AgAAAAEAAAD4//z/AgAAAAEAAAD4//3/AgAAAAEAAAD4//7/AgAAAAEAAAD4////AgAAAAEAAAD4/wAAAgAAAAEAAAD4/wEAAgAAAAEAAAD4/wIAAgAAAAEAAAD4/wMAAgAAAAEAAAD4/wQAAgAAAAEAAAD4/wUAAgAAAAEAAAAHAPr/AgAAAAEAAAAHAPv/AgAAAAEAAAAHAPz/AgAAAAEAAAAHAP3/AgAAAAEAAAAHAP7/AgAAAAEAAAAHAP//AgAAAAEAAAAHAAAAAgAAAAEAAAAHAAEAAgAAAAEAAAAHAAIAAgAAAAEAAAAHAAMAAgAAAAEAAAAHAAQAAgAAAAEAAAAHAAUAAgAAAAEAAAAEAAQAAwACAAcAAAAFAAQAAwADAAcAAAADAPv/AwABAAQAAAADAPz/AwABAAUAAAADAP3/AwABAAYAAAAEAPv/AwACAAQAAAAEAPz/AwACAAUAAAAEAP3/AwACAAYAAAAFAPv/AwADAAQAAAAFAPz/AwADAAUAAAAFAP3/AwADAAYAAAADAAQAAwABAAcAAAA=")
+tile_set = SubResource("TileSet_0ate1")
